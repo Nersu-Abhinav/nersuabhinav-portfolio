@@ -3556,6 +3556,10 @@ article.active .tech-category-block:nth-child(8) { animation-delay: 0.48s; }
 
 
 @media (max-width: 1249px) {
+  .sidebar {
+    max-height: 142px;
+  }
+
   .info-content .name {
     text-align: center;
   }
