@@ -3365,3 +3365,65 @@ article.active .tech-category-block:nth-child(8) { animation-delay: 0.48s; }
   color: var(--light-gray-70);
   line-height: 1.55;
 }
+
+
+/*-----------------------------------*\
+  #MOBILE FLOATING GLASS NAVBAR
+\*-----------------------------------*/
+
+@media (max-width: 1023px) {
+  .navbar {
+    bottom: 0;
+    left: 0;
+    transform: none;
+    width: 100%;
+    max-width: 100%;
+    border-radius: 16px 16px 0 0;
+    background: hsla(240, 3%, 11%, 0.92);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: none;
+    border-top: 1px solid var(--jet);
+    box-shadow: 0 -8px 28px hsla(0, 0%, 0%, 0.45);
+    padding: 0 10px;
+    transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
+  }
+
+  .navbar.nav-hidden {
+    transform: translateY(110%);
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .navbar-list {
+    justify-content: space-around;
+    gap: 0;
+    padding: 0;
+  }
+
+  .navbar-item {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+  }
+
+  .navbar-link {
+    width: 100%;
+    text-align: center;
+    padding: 16px 8px;
+    border-radius: 0;
+    font-size: 13px;
+    font-weight: var(--fw-500);
+    border-top: 2px solid transparent;
+    transition: color 0.25s ease, border-color 0.25s ease;
+  }
+
+  .navbar-link.active {
+    background: transparent;
+    border: none;
+    border-top: 2px solid var(--orange-yellow-crayola);
+    color: var(--orange-yellow-crayola);
+    font-weight: var(--fw-600);
+    box-shadow: none;
+  }
+}
