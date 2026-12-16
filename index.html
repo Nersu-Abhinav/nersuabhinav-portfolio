@@ -5,12 +5,16 @@
   <meta charset="UTF-8">
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>vCard - Personal Portfolio</title>
+  <title>Nersu Abhinav | Full Stack Developer in Hyderabad</title>
+  <meta name="description" content="Portfolio of Nersu Abhinav — B.Tech CSE (AI & ML) student at IARE, Hyderabad. AI/ML Engineer, Full-Stack Developer, and UI/UX Designer.">
+  <meta property="og:title" content="Nersu Abhinav — AI/ML & Full-Stack Developer">
+  <meta property="og:description" content="Explore PrepGenius AI, CineMatch AI, FitForge, TriVault, and technical expertise.">
+  <meta property="og:type" content="website">
 
   <!--
     - favicon
   -->
-  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3CclipPath id='c'%3E%3Ccircle cx='32' cy='32' r='28'/%3E%3C/clipPath%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='31' fill='%23121214' stroke='%23FFCA28' stroke-width='3'/%3E%3Cimage href='http://localhost:8080/assets/images/my-avatar.png' x='4' y='4' width='56' height='56' clip-path='url(%23c)' preserveAspectRatio='xMidYMid slice'/%3E%3C/svg%3E">
 
   <!--
     - custom css link
@@ -22,10 +26,31 @@
   -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 </head>
 
 <body>
+
+  <!--
+    - #PRELOADER
+  -->
+  <div class="preloader" data-preloader aria-hidden="true">
+    <div class="preloader-signature-wrap">
+      <svg class="signature-svg" viewBox="0 0 900 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="sigGold" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#FFE082"/>
+            <stop offset="50%" stop-color="#FFCA28"/>
+            <stop offset="100%" stop-color="#FFB300"/>
+          </linearGradient>
+        </defs>
+        <text x="50%" y="118" text-anchor="middle" class="signature-text" stroke="url(#sigGold)" fill="url(#sigGold)">Nersu Abhinav</text>
+        <path d="M 190 148 Q 450 132 710 148" class="signature-flourish" stroke="url(#sigGold)" stroke-linecap="round"/>
+      </svg>
+      <p class="preloader-role">AI/ML &amp; Full-Stack Developer</p>
+    </div>
+  </div>
 
   <!--
     - #MAIN
@@ -42,13 +67,13 @@
       <div class="sidebar-info">
 
         <figure class="avatar-box">
-          <img src="./assets/images/my-avatar.png" alt="Richard hanrick" width="80">
+          <img src="./assets/images/my-avatar.png" alt="Nersu Abhinav" width="80">
         </figure>
 
         <div class="info-content">
-          <h1 class="name" title="Richard hanrick">Richard hanrick</h1>
+          <h1 class="name" title="Nersu Abhinav">Nersu Abhinav</h1>
 
-          <p class="title">Web developer</p>
+          <p class="title">AI/ML &amp; Full-Stack Developer</p>
         </div>
 
         <button class="info_more-btn" data-sidebar-btn>
@@ -68,13 +93,41 @@
           <li class="contact-item">
 
             <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
+              <ion-icon name="school-outline"></ion-icon>
             </div>
 
             <div class="contact-info">
-              <p class="contact-title">Email</p>
+              <p class="contact-title">Education</p>
 
-              <a href="mailto:richard@example.com" class="contact-link">richard@example.com</a>
+              <time datetime="2027-05">B.Tech CSE (AIML) · May 2027</time>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="briefcase-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Experience</p>
+
+              <p class="contact-link">Ex-Frontend Intern @ GSPANN</p>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="logo-github"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">GitHub</p>
+
+              <a href="https://github.com/Nersu-Abhinav" target="_blank" rel="noopener noreferrer" class="contact-link">Nersu-Abhinav</a>
             </div>
 
           </li>
@@ -88,35 +141,7 @@
             <div class="contact-info">
               <p class="contact-title">Phone</p>
 
-              <a href="tel:+12133522795" class="contact-link">+1 (213) 352-2795</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Birthday</p>
-
-              <time datetime="1982-06-23">June 23, 1982</time>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Location</p>
-
-              <address>Sacramento, California, USA</address>
+              <a href="tel:+917416002610" class="contact-link">+91 74160 02610</a>
             </div>
 
           </li>
@@ -128,20 +153,14 @@
         <ul class="social-list">
 
           <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-facebook"></ion-icon>
+            <a href="mailto:abhinavnerusu@gmail.com" class="social-link" data-copy-email="abhinavnerusu@gmail.com" aria-label="Email" title="Copy Email: abhinavnerusu@gmail.com">
+              <ion-icon name="mail-outline"></ion-icon>
             </a>
           </li>
 
           <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-twitter"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-instagram"></ion-icon>
+            <a href="https://www.linkedin.com/in/nersu-abhinav-a6a279339/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn" title="LinkedIn: Nersu Abhinav">
+              <ion-icon name="logo-linkedin"></ion-icon>
             </a>
           </li>
 
@@ -178,11 +197,7 @@
           </li>
 
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portfolio</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Blog</button>
+            <button class="navbar-link" data-nav-link>Projects</button>
           </li>
 
           <li class="navbar-item">
@@ -209,17 +224,22 @@
 
         <section class="about-text">
           <p>
-            I'm Creative Director and UI/UX Designer from Sydney, Australia, working in web development and print media.
-            I enjoy
-            turning complex problems into simple, beautiful and intuitive designs.
+            I'm <strong>Nersu Abhinav</strong>, a final-year <strong>B.Tech CSE (AI &amp; ML)</strong> student at the
+            <strong>Institute of Aeronautical Engineering (IARE)</strong>, Hyderabad (expected graduation May 2027).
           </p>
 
           <p>
-            My job is to build your website so that it is functional and user-friendly but at the same time attractive.
-            Moreover, I
-            add personal touch to your product and make sure that is eye-catching and easy to use. My aim is to bring
-            across your
-            message and identity in the most creative way. I created web design for many famous brand companies.
+            I specialize in <strong>AI/ML Engineering</strong>, <strong>Full-Stack Development</strong>, and
+            <strong>UI/UX Design</strong>. Backed by hands-on frontend internship experience at
+            <strong>GSPANN Technologies</strong>, I enjoy transforming complex ideas into practical,
+            production-oriented applications—from NLP-powered interview platforms and recommendation engines to
+            full-stack fitness and personal finance apps.
+          </p>
+
+          <p>
+            My focus is on building <strong>complete, scalable products</strong> that combine strong
+            <strong>systems architecture</strong> with refined user experiences, while actively seeking impactful
+            <strong>SDE</strong> and <strong>AI/ML engineering</strong> opportunities.
           </p>
         </section>
 
@@ -237,15 +257,14 @@
             <li class="service-item">
 
               <div class="service-icon-box">
-                <img src="./assets/images/icon-design.svg
-                " alt="design icon" width="40">
+                <ion-icon name="hardware-chip-outline"></ion-icon>
               </div>
 
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Web design</h4>
+                <h4 class="h4 service-item-title">AI &amp; Machine Learning</h4>
 
                 <p class="service-item-text">
-                  The most modern and high-quality design made at a professional level.
+                  Building ML, deep learning, NLP, computer vision, and recommendation systems with Python, Scikit-learn, and TensorFlow.
                 </p>
               </div>
 
@@ -254,14 +273,14 @@
             <li class="service-item">
 
               <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
+                <ion-icon name="layers-outline"></ion-icon>
               </div>
 
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Web development</h4>
+                <h4 class="h4 service-item-title">Full-Stack Development</h4>
 
                 <p class="service-item-text">
-                  High-quality development of sites at the professional level.
+                  Developing end-to-end web applications using React.js, Node.js, Express.js, FastAPI, REST APIs, and TiDB Cloud.
                 </p>
               </div>
 
@@ -270,14 +289,14 @@
             <li class="service-item">
 
               <div class="service-icon-box">
-                <img src="./assets/images/icon-app.svg" alt="mobile app icon" width="40">
+                <ion-icon name="color-palette-outline"></ion-icon>
               </div>
 
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Mobile apps</h4>
+                <h4 class="h4 service-item-title">Frontend &amp; UI/UX Design</h4>
 
                 <p class="service-item-text">
-                  Professional development of applications for iOS and Android.
+                  Crafting clean, responsive interfaces with HTML5, CSS3, JavaScript, React.js, and Tailwind CSS.
                 </p>
               </div>
 
@@ -286,14 +305,14 @@
             <li class="service-item">
 
               <div class="service-icon-box">
-                <img src="./assets/images/icon-photo.svg" alt="camera icon" width="40">
+                <ion-icon name="rocket-outline"></ion-icon>
               </div>
 
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Photography</h4>
+                <h4 class="h4 service-item-title">Product Engineering</h4>
 
                 <p class="service-item-text">
-                  I make high-quality photos of any category at a professional level.
+                  Turning practical problems into complete, usable software products—preparing for SDE and AI/ML roles.
                 </p>
               </div>
 
@@ -303,204 +322,83 @@
 
         </section>
 
-
         <!--
-          - testimonials
+          - engineering approach
         -->
 
-        <section class="testimonials">
-
-          <h3 class="h3 testimonials-title">Testimonials</h3>
-
-          <ul class="testimonials-list has-scrollbar">
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Daniel lewis</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-2.png" alt="Jessica miller" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Jessica miller</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-3.png" alt="Emily evans" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Emily evans</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-4.png" alt="Henry william" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Henry william</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-          </ul>
-
+        <section class="about-extra">
+          <h3 class="h3 service-title">How I Build</h3>
+          <div class="workflow-bento">
+            <div class="workflow-card">
+              <span class="workflow-num">01</span>
+              <h4 class="workflow-card-title">Discover &amp; Architect</h4>
+              <p class="workflow-card-text">Define the core problem, research models/APIs, and design clean system architecture.</p>
+            </div>
+            <div class="workflow-card">
+              <span class="workflow-num">02</span>
+              <h4 class="workflow-card-title">Design &amp; Prototype</h4>
+              <p class="workflow-card-text">Craft minimal, responsive interfaces with thoughtful UX and smooth interactions.</p>
+            </div>
+            <div class="workflow-card">
+              <span class="workflow-num">03</span>
+              <h4 class="workflow-card-title">Engineer &amp; Test</h4>
+              <p class="workflow-card-text">Build full-stack services, AI/ML pipelines, and validate edge cases thoroughly.</p>
+            </div>
+            <div class="workflow-card">
+              <span class="workflow-num">04</span>
+              <h4 class="workflow-card-title">Ship &amp; Iterate</h4>
+              <p class="workflow-card-text">Deploy production-ready products and refine performance through real feedback.</p>
+            </div>
+          </div>
         </section>
 
-
         <!--
-          - testimonials modal
+          - coding profiles
         -->
+
+        <section class="about-extra">
+          <h3 class="h3 service-title">Coding Profiles</h3>
+          <div class="coding-profiles-grid">
+            <a href="https://leetcode.com/u/abhinav_nersu/" target="_blank" rel="noopener noreferrer" class="coding-profile-card leetcode">
+              <div class="coding-profile-icon">
+                <ion-icon name="code-slash-outline"></ion-icon>
+              </div>
+              <div class="coding-profile-info">
+                <h4 class="coding-profile-name">LeetCode</h4>
+              </div>
+              <ion-icon name="open-outline" class="coding-profile-arrow"></ion-icon>
+            </a>
+
+            <a href="https://www.geeksforgeeks.org/profile/23951acv4l?tab=activity" target="_blank" rel="noopener noreferrer" class="coding-profile-card gfg">
+              <div class="coding-profile-icon">
+                <ion-icon name="terminal-outline"></ion-icon>
+              </div>
+              <div class="coding-profile-info">
+                <h4 class="coding-profile-name">GeeksforGeeks</h4>
+              </div>
+              <ion-icon name="open-outline" class="coding-profile-arrow"></ion-icon>
+            </a>
+
+            <a href="https://www.hackerrank.com/profile/abhinavnerusu" target="_blank" rel="noopener noreferrer" class="coding-profile-card hackerrank">
+              <div class="coding-profile-icon">
+                <ion-icon name="ribbon-outline"></ion-icon>
+              </div>
+              <div class="coding-profile-info">
+                <h4 class="coding-profile-name">HackerRank</h4>
+              </div>
+              <ion-icon name="open-outline" class="coding-profile-arrow"></ion-icon>
+            </a>
+          </div>
+        </section>
 
         <div class="modal-container" data-modal-container>
-
           <div class="overlay" data-overlay></div>
-
           <section class="testimonials-modal">
-
             <button class="modal-close-btn" data-modal-close-btn>
               <ion-icon name="close-outline"></ion-icon>
             </button>
-
-            <div class="modal-img-wrapper">
-              <figure class="modal-avatar-box">
-                <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="80" data-modal-img>
-              </figure>
-
-              <img src="./assets/images/icon-quote.svg" alt="quote icon">
-            </div>
-
-            <div class="modal-content">
-
-              <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
-
-              <time datetime="2021-06-14">14 June, 2021</time>
-
-              <div data-modal-text>
-                <p>
-                  Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                  lot of experience
-                  and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                  consectetur adipiscing
-                  elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                </p>
-              </div>
-
-            </div>
-
           </section>
-
         </div>
-
-
-        <!--
-          - clients
-        -->
-
-        <section class="clients">
-
-          <h3 class="h3 clients-title">Clients</h3>
-
-          <ul class="clients-list has-scrollbar">
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-1-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-2-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-3-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-4-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-5-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-6-color.png" alt="client logo">
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
 
       </article>
 
@@ -531,51 +429,39 @@
           <ol class="timeline-list">
 
             <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">University school of the arts</h4>
-
-              <span>2007 — 2008</span>
-
-              <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et
-                quas molestias
-                exceptur.
-              </p>
-
+              <div class="edu-header-row">
+                <div class="edu-crest" aria-hidden="true">IARE</div>
+                <h4 class="h4 timeline-item-title">Institute of Aeronautical Engineering (IARE)</h4>
+              </div>
+              <span>Expected May 2027 · CGPA: 7.5 · Hyderabad</span>
+              <p class="timeline-text">B.Tech in CSE (Artificial Intelligence &amp; Machine Learning)</p>
             </li>
 
             <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">New york academy of art</h4>
-
-              <span>2006 — 2007</span>
-
-              <p class="timeline-text">
-                Ratione voluptatem sequi nesciunt, facere quisquams facere menda ossimus, omnis voluptas assumenda est
-                omnis..
-              </p>
-
+              <div class="edu-header-row">
+                <div class="edu-crest" aria-hidden="true">SC</div>
+                <h4 class="h4 timeline-item-title">Sri Chaitanya Junior College</h4>
+              </div>
+              <span>2021 – 2023 · 877 / 1000</span>
+              <p class="timeline-text">Intermediate (MPC)</p>
             </li>
 
             <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">High school of art and design</h4>
-
-              <span>2002 — 2004</span>
-
-              <p class="timeline-text">
-                Duis aute irure dolor in reprehenderit in voluptate, quila voluptas mag odit aut fugit, sed consequuntur
-                magni dolores
-                eos.
-              </p>
-
+              <div class="edu-header-row">
+                <div class="edu-crest" aria-hidden="true">KR</div>
+                <h4 class="h4 timeline-item-title">Keshava Reddy School</h4>
+              </div>
+              <span>2021 · 10 / 10 CGPA</span>
+              <p class="timeline-text">10th Standard (SSC)</p>
             </li>
 
           </ol>
 
         </section>
 
-        <section class="timeline">
+        <div class="resume-divider"></div>
+
+        <section class="timeline" data-resume-section="experience">
 
           <div class="title-wrapper">
             <div class="icon-box">
@@ -589,42 +475,13 @@
 
             <li class="timeline-item">
 
-              <h4 class="h4 timeline-item-title">Creative director</h4>
+              <h4 class="h4 timeline-item-title">Frontend Developer Intern — GSPANN Technologies</h4>
 
-              <span>2015 — Present</span>
-
-              <p class="timeline-text">
-                Nemo enim ipsam voluptatem blanditiis praesentium voluptum delenit atque corrupti, quos dolores et qvuas
-                molestias
-                exceptur.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Art director</h4>
-
-              <span>2013 — 2015</span>
+              <span>3-Month Internship (Former)</span>
 
               <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et
-                quas molestias
-                exceptur.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Web designer</h4>
-
-              <span>2010 — 2013</span>
-
-              <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et
-                quas molestias
-                exceptur.
+                Worked on frontend development and webpage implementation, gaining practical exposure to HTML, CSS,
+                JavaScript, React.js, and modern web development workflows.
               </p>
 
             </li>
@@ -633,65 +490,235 @@
 
         </section>
 
-        <section class="skill">
+        <div class="resume-divider"></div>
 
-          <h3 class="h3 skills-title">My skills</h3>
+        <section class="skill" data-resume-section="skills">
 
-          <ul class="skills-list content-card">
+          <h3 class="h3 skills-title">Technical Knowledge</h3>
 
-            <li class="skills-item">
+          <div class="tech-filter-bar">
+            <button type="button" class="tech-filter-btn active" data-tech-filter="all">All</button>
+            <button type="button" class="tech-filter-btn" data-tech-filter="ai">AI &amp; ML</button>
+            <button type="button" class="tech-filter-btn" data-tech-filter="web">Frontend &amp; Backend</button>
+            <button type="button" class="tech-filter-btn" data-tech-filter="lang">Languages &amp; DBs</button>
+            <button type="button" class="tech-filter-btn" data-tech-filter="tools">Tools &amp; CS</button>
+          </div>
 
-              <div class="title-wrapper">
-                <h5 class="h5">Web design</h5>
-                <data value="80">80%</data>
+          <div class="tech-showcase">
+
+            <div class="tech-category-block" data-tech-cat="lang">
+              <h4 class="tech-category-header">
+                <ion-icon name="code-slash-outline"></ion-icon>
+                <span>Programming Languages</span>
+              </h4>
+              <div class="tech-grid">
+                <div class="tech-tile" title="Python">
+                  <i class="devicon-python-plain colored"></i>
+                  <span>Python</span>
+                </div>
+                <div class="tech-tile" title="Java">
+                  <i class="devicon-java-plain colored"></i>
+                  <span>Java</span>
+                </div>
+                <div class="tech-tile" title="JavaScript">
+                  <i class="devicon-javascript-plain colored"></i>
+                  <span>JavaScript</span>
+                </div>
+                <div class="tech-tile" title="SQL">
+                  <i class="devicon-azuresqldatabase-plain colored"></i>
+                  <span>SQL</span>
+                </div>
               </div>
+            </div>
 
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
+            <div class="tech-category-block" data-tech-cat="web">
+              <h4 class="tech-category-header">
+                <ion-icon name="desktop-outline"></ion-icon>
+                <span>Frontend Development</span>
+              </h4>
+              <div class="tech-grid">
+                <div class="tech-tile" title="HTML5">
+                  <i class="devicon-html5-plain colored"></i>
+                  <span>HTML5</span>
+                </div>
+                <div class="tech-tile" title="CSS3">
+                  <i class="devicon-css3-plain colored"></i>
+                  <span>CSS3</span>
+                </div>
+                <div class="tech-tile" title="React.js">
+                  <i class="devicon-react-original colored"></i>
+                  <span>React.js</span>
+                </div>
+                <div class="tech-tile" title="Tailwind CSS">
+                  <i class="devicon-tailwindcss-original colored"></i>
+                  <span>Tailwind CSS</span>
+                </div>
               </div>
+            </div>
 
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Graphic design</h5>
-                <data value="70">70%</data>
+            <div class="tech-category-block" data-tech-cat="web">
+              <h4 class="tech-category-header">
+                <ion-icon name="server-outline"></ion-icon>
+                <span>Backend Development</span>
+              </h4>
+              <div class="tech-grid">
+                <div class="tech-tile" title="Node.js">
+                  <i class="devicon-nodejs-plain colored"></i>
+                  <span>Node.js</span>
+                </div>
+                <div class="tech-tile" title="Express.js">
+                  <i class="devicon-express-original" style="color: #f8fafc;"></i>
+                  <span>Express.js</span>
+                </div>
+                <div class="tech-tile" title="FastAPI">
+                  <i class="devicon-fastapi-plain colored"></i>
+                  <span>FastAPI</span>
+                </div>
+                <div class="tech-tile" title="REST APIs">
+                  <ion-icon name="swap-horizontal-outline"></ion-icon>
+                  <span>REST APIs</span>
+                </div>
+                <div class="tech-tile" title="JWT Authentication">
+                  <ion-icon name="shield-checkmark-outline"></ion-icon>
+                  <span>JWT Auth</span>
+                </div>
               </div>
+            </div>
 
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 70%;"></div>
+            <div class="tech-category-block" data-tech-cat="ai">
+              <h4 class="tech-category-header">
+                <ion-icon name="sparkles-outline"></ion-icon>
+                <span>AI &amp; Machine Learning</span>
+              </h4>
+              <div class="tech-grid">
+                <div class="tech-tile" title="Machine Learning">
+                  <ion-icon name="hardware-chip-outline"></ion-icon>
+                  <span>Machine Learning</span>
+                </div>
+                <div class="tech-tile" title="Deep Learning">
+                  <ion-icon name="git-network-outline"></ion-icon>
+                  <span>Deep Learning</span>
+                </div>
+                <div class="tech-tile" title="Natural Language Processing">
+                  <ion-icon name="chatbubbles-outline"></ion-icon>
+                  <span>NLP</span>
+                </div>
+                <div class="tech-tile" title="Computer Vision">
+                  <ion-icon name="eye-outline"></ion-icon>
+                  <span>Computer Vision</span>
+                </div>
+                <div class="tech-tile" title="Neural Networks">
+                  <ion-icon name="pulse-outline"></ion-icon>
+                  <span>Neural Networks</span>
+                </div>
               </div>
+            </div>
 
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Branding</h5>
-                <data value="90">90%</data>
+            <div class="tech-category-block" data-tech-cat="ai">
+              <h4 class="tech-category-header">
+                <ion-icon name="cube-outline"></ion-icon>
+                <span>Libraries &amp; Frameworks</span>
+              </h4>
+              <div class="tech-grid">
+                <div class="tech-tile" title="NumPy">
+                  <i class="devicon-numpy-plain colored"></i>
+                  <span>NumPy</span>
+                </div>
+                <div class="tech-tile" title="Pandas">
+                  <i class="devicon-pandas-plain" style="color: #e2e8f0;"></i>
+                  <span>Pandas</span>
+                </div>
+                <div class="tech-tile" title="Scikit-learn">
+                  <i class="devicon-scikitlearn-plain colored"></i>
+                  <span>Scikit-learn</span>
+                </div>
+                <div class="tech-tile" title="TensorFlow">
+                  <i class="devicon-tensorflow-original colored"></i>
+                  <span>TensorFlow</span>
+                </div>
               </div>
+            </div>
 
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 90%;"></div>
+            <div class="tech-category-block" data-tech-cat="lang">
+              <h4 class="tech-category-header">
+                <ion-icon name="layers-outline"></ion-icon>
+                <span>Databases</span>
+              </h4>
+              <div class="tech-grid">
+                <div class="tech-tile" title="MySQL">
+                  <i class="devicon-mysql-plain colored"></i>
+                  <span>MySQL</span>
+                </div>
+                <div class="tech-tile" title="PostgreSQL">
+                  <i class="devicon-postgresql-plain colored"></i>
+                  <span>PostgreSQL</span>
+                </div>
+                <div class="tech-tile" title="TiDB Cloud">
+                  <ion-icon name="cloud-outline"></ion-icon>
+                  <span>TiDB Cloud</span>
+                </div>
               </div>
+            </div>
 
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">WordPress</h5>
-                <data value="50">50%</data>
+            <div class="tech-category-block" data-tech-cat="tools">
+              <h4 class="tech-category-header">
+                <ion-icon name="construct-outline"></ion-icon>
+                <span>Developer Tools</span>
+              </h4>
+              <div class="tech-grid">
+                <div class="tech-tile" title="Git">
+                  <i class="devicon-git-plain colored"></i>
+                  <span>Git</span>
+                </div>
+                <div class="tech-tile" title="GitHub">
+                  <i class="devicon-github-original" style="color: #f8fafc;"></i>
+                  <span>GitHub</span>
+                </div>
+                <div class="tech-tile" title="VS Code">
+                  <i class="devicon-vscode-plain colored"></i>
+                  <span>VS Code</span>
+                </div>
+                <div class="tech-tile" title="Jupyter Notebook">
+                  <i class="devicon-jupyter-plain colored"></i>
+                  <span>Jupyter</span>
+                </div>
+                <div class="tech-tile" title="Postman">
+                  <i class="devicon-postman-plain colored"></i>
+                  <span>Postman</span>
+                </div>
               </div>
+            </div>
 
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 50%;"></div>
+            <div class="tech-category-block" data-tech-cat="tools">
+              <h4 class="tech-category-header">
+                <ion-icon name="library-outline"></ion-icon>
+                <span>CS Fundamentals</span>
+              </h4>
+              <div class="tech-grid">
+                <div class="tech-tile" title="Data Structures and Algorithms">
+                  <ion-icon name="git-branch-outline"></ion-icon>
+                  <span>DSA</span>
+                </div>
+                <div class="tech-tile" title="Object-Oriented Programming">
+                  <ion-icon name="shapes-outline"></ion-icon>
+                  <span>OOP</span>
+                </div>
+                <div class="tech-tile" title="Database Management Systems">
+                  <ion-icon name="server-outline"></ion-icon>
+                  <span>DBMS</span>
+                </div>
+                <div class="tech-tile" title="Operating Systems">
+                  <ion-icon name="terminal-outline"></ion-icon>
+                  <span>OS</span>
+                </div>
+                <div class="tech-tile" title="Computer Networks">
+                  <ion-icon name="globe-outline"></ion-icon>
+                  <span>Networks</span>
+                </div>
               </div>
+            </div>
 
-            </li>
-
-          </ul>
+          </div>
 
         </section>
 
@@ -705,10 +732,10 @@
         - #PORTFOLIO
       -->
 
-      <article class="portfolio" data-page="portfolio">
+      <article class="portfolio" data-page="projects">
 
         <header>
-          <h2 class="h2 article-title">Portfolio</h2>
+          <h2 class="h2 article-title">Projects</h2>
         </header>
 
         <section class="projects">
@@ -720,15 +747,15 @@
             </li>
 
             <li class="filter-item">
-              <button data-filter-btn>Web design</button>
+              <button data-filter-btn>AI &amp; ML</button>
             </li>
 
             <li class="filter-item">
-              <button data-filter-btn>Applications</button>
+              <button data-filter-btn>Full-Stack</button>
             </li>
 
             <li class="filter-item">
-              <button data-filter-btn>Web development</button>
+              <button data-filter-btn>In Development</button>
             </li>
 
           </ul>
@@ -752,15 +779,15 @@
               </li>
 
               <li class="select-item">
-                <button data-select-item>Web design</button>
+                <button data-select-item>AI &amp; ML</button>
               </li>
 
               <li class="select-item">
-                <button data-select-item>Applications</button>
+                <button data-select-item>Full-Stack</button>
               </li>
 
               <li class="select-item">
-                <button data-select-item>Web development</button>
+                <button data-select-item>In Development</button>
               </li>
 
             </ul>
@@ -769,356 +796,70 @@
 
           <ul class="project-list">
 
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
+            <li class="project-item  active" data-filter-item data-category="ai & ml" data-project-key="prepgenius">
+              <a href="https://prep-genius-ai-pearl.vercel.app/" target="_blank" rel="noopener noreferrer">
 
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
-
-                  <img src="./assets/images/project-1.jpg" alt="finance" loading="lazy">
+                  <img src="./assets/images/prepgenius-cover.jpg" alt="PrepGenius AI" loading="lazy">
                 </figure>
 
-                <h3 class="project-title">Finance</h3>
+                <h3 class="project-title">PrepGenius AI</h3>
 
-                <p class="project-category">Web development</p>
+                <p class="project-category">AI &amp; ML · React, Node.js, FastAPI, TiDB</p>
 
               </a>
             </li>
 
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
+            <li class="project-item  active" data-filter-item data-category="ai & ml" data-project-key="cinematch">
+              <a href="https://github.com/Nersu-Abhinav/CineMatch-AI" target="_blank" rel="noopener noreferrer">
 
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
-
-                  <img src="./assets/images/project-2.png" alt="orizon" loading="lazy">
+                  <img src="./assets/images/cinematch-cover.jpg" alt="CineMatch AI" loading="lazy">
                 </figure>
 
-                <h3 class="project-title">Orizon</h3>
+                <h3 class="project-title">CineMatch AI</h3>
 
-                <p class="project-category">Web development</p>
+                <p class="project-category">AI &amp; ML · KNN, SVD, TF-IDF, FastAPI</p>
 
               </a>
             </li>
 
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
+            <li class="project-item  active" data-filter-item data-category="full-stack" data-project-key="fitforge">
+              <a href="https://github.com/Nersu-Abhinav/FitForge" target="_blank" rel="noopener noreferrer">
 
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
-
-                  <img src="./assets/images/project-3.jpg" alt="fundo" loading="lazy">
+                  <img src="./assets/images/fitforge-cover.jpg" alt="FitForge" loading="lazy">
                 </figure>
 
-                <h3 class="project-title">Fundo</h3>
+                <h3 class="project-title">FitForge</h3>
 
-                <p class="project-category">Web design</p>
+                <p class="project-category">Full-Stack · React &amp; TiDB Cloud</p>
 
               </a>
             </li>
 
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="#">
+            <li class="project-item  active" data-filter-item data-category="in development" data-project-key="neuraltwin">
+              <a href="https://github.com/Nersu-Abhinav" target="_blank" rel="noopener noreferrer">
 
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
-
-                  <img src="./assets/images/project-4.png" alt="brawlhalla" loading="lazy">
+                  <img src="./assets/images/neuraltwin-cover.jpg" alt="NeuralTwin" loading="lazy">
                 </figure>
 
-                <h3 class="project-title">Brawlhalla</h3>
+                <h3 class="project-title">NeuralTwin</h3>
 
-                <p class="project-category">Applications</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-5.png" alt="dsm." loading="lazy">
-                </figure>
-
-                <h3 class="project-title">DSM.</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-6.png" alt="metaspark" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">MetaSpark</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-7.png" alt="summary" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Summary</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-8.jpg" alt="task manager" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Task Manager</h3>
-
-                <p class="project-category">Applications</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-9.png" alt="arrival" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Arrival</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #BLOG
-      -->
-
-      <article class="blog" data-page="blog">
-
-        <header>
-          <h2 class="h2 article-title">Blog</h2>
-        </header>
-
-        <section class="blog-posts">
-
-          <ul class="blog-posts-list">
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-1.jpg" alt="Design conferences in 2022" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design conferences in 2022</h3>
-
-                  <p class="blog-text">
-                    Veritatis et quasi architecto beatae vitae dicta sunt, explicabo.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-2.jpg" alt="Best fonts every designer" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Best fonts every designer</h3>
-
-                  <p class="blog-text">
-                    Sed ut perspiciatis, nam libero tempore, cum soluta nobis est eligendi.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-3.jpg" alt="Design digest #80" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design digest #80</h3>
-
-                  <p class="blog-text">
-                    Excepteur sint occaecat cupidatat no proident, quis nostrum exercitationem ullam corporis suscipit.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-4.jpg" alt="UI interactions of the week" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">UI interactions of the week</h3>
-
-                  <p class="blog-text">
-                    Enim ad minim veniam, consectetur adipiscing elit, quis nostrud exercitation ullamco laboris nisi.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-5.jpg" alt="The forgotten art of spacing" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">The forgotten art of spacing</h3>
-
-                  <p class="blog-text">
-                    Maxime placeat, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-6.jpg" alt="Design digest #79" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design digest #79</h3>
-
-                  <p class="blog-text">
-                    Optio cumque nihil impedit uo minus quod maxime placeat, velit esse cillum.
-                  </p>
-
-                </div>
+                <p class="project-category">In Development · AI/ML Concept</p>
 
               </a>
             </li>
@@ -1146,9 +887,41 @@
         <section class="mapbox" data-mapbox>
           <figure>
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d199666.5651251294!2d-121.58334177520186!3d38.56165006739519!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x809ac672b28397f9%3A0x921f6aaa74197fdb!2sSacramento%2C%20CA%2C%20USA!5e0!3m2!1sen!2sbd!4v1647608789441!5m2!1sen!2sbd"
+              src="https://www.google.com/maps?q=Hyderabad,Telangana,India&output=embed"
               width="400" height="300" loading="lazy"></iframe>
           </figure>
+        </section>
+
+        <section class="contact-quick-grid">
+          <button type="button" class="contact-quick-card" data-copy-email="abhinavnerusu@gmail.com" title="Click to copy email">
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+            <div>
+              <p class="contact-quick-label">Email (Click to Copy)</p>
+              <p class="contact-quick-value">abhinavnerusu@gmail.com</p>
+            </div>
+          </button>
+
+          <a href="https://www.linkedin.com/in/nersu-abhinav-a6a279339/" target="_blank" rel="noopener noreferrer" class="contact-quick-card">
+            <div class="icon-box">
+              <ion-icon name="logo-linkedin"></ion-icon>
+            </div>
+            <div>
+              <p class="contact-quick-label">LinkedIn</p>
+              <p class="contact-quick-value">Nersu Abhinav</p>
+            </div>
+          </a>
+
+          <a href="https://github.com/Nersu-Abhinav" target="_blank" rel="noopener noreferrer" class="contact-quick-card">
+            <div class="icon-box">
+              <ion-icon name="logo-github"></ion-icon>
+            </div>
+            <div>
+              <p class="contact-quick-label">GitHub</p>
+              <p class="contact-quick-value">Nersu-Abhinav</p>
+            </div>
+          </a>
         </section>
 
         <section class="contact-form">
@@ -1170,6 +943,8 @@
               <span>Send Message</span>
             </button>
 
+            <div class="form-status-banner" data-form-status role="status" aria-live="polite"></div>
+
           </form>
 
         </section>
@@ -1184,6 +959,56 @@
 
 
 
+
+  <!--
+    - #PROJECT CASE STUDY MODAL
+  -->
+  <div class="case-modal-container" data-case-modal-container aria-hidden="true">
+    <div class="case-overlay" data-case-overlay></div>
+    <section class="case-study-modal has-scrollbar" role="dialog" aria-modal="true" aria-labelledby="case-modal-title">
+      <button type="button" class="modal-close-btn" data-case-modal-close aria-label="Close case study">
+        <ion-icon name="close-outline"></ion-icon>
+      </button>
+
+      <div class="case-modal-header">
+        <div class="case-modal-meta">
+          <span class="case-status-badge" id="case-modal-status"></span>
+          <span class="case-category-label" id="case-modal-category"></span>
+        </div>
+        <h3 class="h2 case-modal-title" id="case-modal-title"></h3>
+      </div>
+
+      <div class="case-modal-section">
+        <h4 class="case-section-heading"><ion-icon name="bulb-outline"></ion-icon> Problem &amp; Overview</h4>
+        <p class="case-section-text" id="case-modal-problem"></p>
+      </div>
+
+      <div class="case-modal-section">
+        <h4 class="case-section-heading"><ion-icon name="git-network-outline"></ion-icon> Architecture &amp; Approach</h4>
+        <p class="case-section-text" id="case-modal-architecture"></p>
+      </div>
+
+      <div class="case-modal-section">
+        <h4 class="case-section-heading"><ion-icon name="checkmark-done-outline"></ion-icon> Key Features</h4>
+        <ul class="case-features-list" id="case-modal-features"></ul>
+      </div>
+
+      <div class="case-modal-section">
+        <h4 class="case-section-heading"><ion-icon name="layers-outline"></ion-icon> Tech Stack</h4>
+        <div class="case-tech-row" id="case-modal-tech"></div>
+      </div>
+
+      <div class="case-modal-actions" id="case-modal-actions"></div>
+    </section>
+  </div>
+
+  <!--
+    - #COPY EMAIL TOAST
+  -->
+  <div class="toast-notification" data-toast role="status" aria-live="polite">
+    <ion-icon name="checkmark-circle"></ion-icon>
+    <span>Email copied: <strong>abhinavnerusu@gmail.com</strong></span>
+  </div>
 
   <!--
     - custom js link
