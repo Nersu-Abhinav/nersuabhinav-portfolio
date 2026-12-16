@@ -522,7 +522,7 @@ document.querySelectorAll(".project-item > a").forEach(function (card) {
 // Circular Gold-Ringed Avatar Favicon
 (function () {
   const img = new Image();
-  img.src = "./assets/images/my-avatar.png";
+  img.src = "./assets/images/nersu-abhinav.jpg";
   img.onload = function () {
     const canvas = document.createElement("canvas");
     canvas.width = 64;
